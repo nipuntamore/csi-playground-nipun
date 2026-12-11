@@ -1,5 +1,5 @@
 
-"use client"
+"use client";
 
 import Image from "next/image";
 import { Filters } from "../components/filter-questions";
@@ -8,55 +8,102 @@ import FilterCheckboxGroup from "../components/checkbox";
 import { QuestionRow } from "../components/question-row";
 import SearchBar from "../components/Searchbar";
 
+export default function prepare() {
+    return (
+        <main className="mx-auto w-full max-w-[1196px] px-4 sm:px-6 lg:px-0">
+            <div className="flex flex-col gap-8 lg:flex-row lg:gap-6">
 
-export default function dashboard(){
-    return(
-        <main className="max-w-[1196px] mx-auto px-4 sm:px-6 lg:px-0">
-            <div className="flex flex-col lg:flex-row gap-6 lg:gap-0">
-                <div className="w-full lg:w-auto shrink-0">
-                    <Filters/>
-                </div>
+                {/* Sidebar */}
+                <aside className="w-full shrink-0 lg:w-[280px]">
+                    <Filters />
+                </aside>
 
-                <div className="w-full min-w-0">
-                    <div className="relative ms-auto me-0 mt-8 sm:mt-[60px] mb-8 sm:mb-[45px] h-[200px] sm:h-[240px] md:h-[287px] overflow-hidden w-full max-w-[838px] rounded-[15px] border border-[#48BAA7] border-[2px]">
+                {/* Main Content */}
+                <section className="w-full min-w-0 flex-1">
 
+                    {/* Banner */}
+                    <div className="
+                        relative mx-auto mt-8 mb-8
+                        h-[220px] w-full max-w-[838px]
+                        overflow-hidden rounded-[15px]
+                        
+                        sm:mt-[60px] sm:mb-[45px]
+                        sm:h-[240px] md:h-[287px]
+                    ">
                         <Image
                             src="/banner-prepare.png"
-                            alt="prepare banner for the site"
-                            width={1196}
-                            height={600}
+                            alt="Prepare banner for the site"
+                            fill
                             priority
-                            className="w-full h-full object-cover object-center"
+                            sizes="(max-width: 1024px) 100vw, 838px"
+                            className="object-cover object-center"
                         />
 
-                        <div className="absolute inset-0 flex flex-col justify-center mt-0 px-5 sm:px-10 md:px-[72px]">
-                            <span className="font-inter font-bold text-[#CCD6F6] text-[27px] sm:text-[36px] md:text-[45px]">
-                                Sharpen your<span className="text-[#48BAA7]"> Skills.</span>
+                        {/* Banner Content */}
+                        <div className="
+                            absolute inset-0 flex flex-col
+                            justify-center px-5
+                            sm:px-10 md:px-[72px]
+                        ">
+                            <span className="
+                                font-inter font-bold
+                                text-[25px] text-[#CCD6F6]
+                                sm:text-[36px] md:text-[45px]
+                            ">
+                                Sharpen your
+                                <span className="text-[#48BAA7]">
+                                    {" "}Skills.
+                                </span>
                             </span>
 
-                            <span className="font-inter font-bold text-[#CCD6F6] text-[12px] sm:text-[14px] md:text-[16px] max-w-[500px]">
-                                Explore a vast collection of coding problems from past contests, academic levels and various topics.
+                            <span className="
+                                mt-2 max-w-[500px]
+                                font-inter text-[12px]
+                                font-bold text-[#CCD6F6]
+                                sm:text-[14px] md:text-[16px]
+                            ">
+                                Explore a vast collection of coding problems
+                                from past contests, academic levels and
+                                various topics.
                             </span>
-                            <span className="mr-60 mt-10"><SearchBar/></span>
+
+                            <div className="
+                                mt-5 w-full max-w-[420px]
+                                sm:mt-7
+                            ">
+                                <SearchBar />
+                            </div>
                         </div>
-                        
                     </div>
 
-                    
-
-                    <div className="pl-0 sm:pl-6 lg:pl-13 mt-15">
-                        <h2 className="mt-8 mb-5 border-l-[7px] border-[#48BAA7] pl-3 text-2xl font-semibold text-foreground sm:mt-12 sm:text-3xl md:text-[36px]">
-                            Recommanded for you
+                    {/* Recommended Questions */}
+                    <div className="
+                        mt-8 w-full min-w-0
+                        lg:pl-6 xl:pl-10
+                    ">
+                        <h2 className="
+                            mb-5 border-l-[7px]
+                            border-[#48BAA7] pl-3
+                            text-2xl font-semibold
+                            text-foreground
+                            sm:text-3xl md:text-[36px]
+                        ">
+                            Recommended for you
                         </h2>
-                        <div className="border-3 border-[#48BAA7] rounded-2xl bg-[#48BAA7]/10 mt-10">
-                            <QuestionRow/>
-                            <QuestionRow/>   
+
+                        <div className="
+                            mt-8 w-full min-w-0
+                            overflow-hidden rounded-2xl
+                            border-2 border-[#48BAA7]
+                            bg-[#48BAA7]/10
+                        ">
+                            <QuestionRow />
+                            <QuestionRow />
                         </div>
-                        
                     </div>
-                </div>
+
+                </section>
             </div>
-            
         </main>
-    )
+    );
 }

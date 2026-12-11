@@ -10,7 +10,7 @@ import { Diff_based_buttons } from "../components/difficulty-based-questionbutto
 export default function dashboard(){
     return(
         <main className="mx-auto w-full max-w-[1196px] px-4 md:px-0">
-            <div className="relative mx-auto mt-8 mb-12 min-h-[340px] w-full max-w-[1196px] overflow-hidden rounded-[15px] border-2 border-[#48BAA7] sm:min-h-[380px] md:mt-[60px] md:mb-[96px] md:min-h-0">
+            <div className="relative mx-auto mt-8 mb-12 min-h-[340px] w-full max-w-[1196px] overflow-hidden rounded-[15px]  border-[#48BAA7] sm:min-h-[380px] md:mt-[60px] md:mb-[96px] md:min-h-0">
                 <Image
                     src="/banner-dashboard.png"
                     alt="App Logo"
@@ -22,8 +22,8 @@ export default function dashboard(){
                 <div className="absolute inset-0 flex flex-col justify-center px-4 py-6 sm:px-8 md:mt-[69px] md:justify-start md:px-0 md:py-0 md:mx-[clamp(32px,12.06%,144px)]">
                     <span className="font-inter text-3xl font-bold leading-tight text-[#CCD6F6] sm:text-5xl md:text-[64px]">Think<span className="text-[#48BAA7]">.</span> Code<span className="text-[#48BAA7]">. Compete.</span></span>
                     <span className="mt-2 max-w-3xl font-inter text-sm font-bold leading-relaxed text-[#CCD6F6] sm:text-lg md:mt-0 md:text-[24px]">Practice programming, solve challenges, sharpen your skills and compete with fellow developers at PCE.</span>
-                    <div className="mt-3 flex flex-wrap gap-3 sm:gap-5 md:mt-0 md:gap-20">
-                        <Link href="/prepare" className="text-[#CCD6F6] mt-3 flex items-center text-sm font-semibold gap-2 border-[2px] sm:text-base md:mt-[28px] border-[#48BAA7] rounded-[15px] p-3 bg-gradient-to-r from-[#00CDBF] to-[#0A192F] mt-[28px] hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 hover:border-[#0A192F]">
+                    <div className="mt-3 flex flex-wrap gap-3 sm:gap-5 md:mt-0 md:gap-10">
+                        <Link href="/prepare" className="text-[#CCD6F6] mt-3 flex items-center text-sm font-semibold gap-2 sm:text-base md:mt-[28px] border-[#48BAA7] rounded-[15px] p-3 bg-gradient-to-r from-teal-500 to-teal-700 text-white hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20">
                             Explore problems 
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
@@ -41,7 +41,7 @@ export default function dashboard(){
                                 <path d="M17 7H7v10" />
                             </svg>
                         </Link>
-                        <Link href="compete" className="text-[#CCD6F6] mt-3 flex items-center text-sm border-[2px] sm:text-base md:mt-[28px] border-[#48BAA7] font-semibold gap-2 border-gradient-to-r from-[#00CDBF] to-[#0A192F] rounded-[15px] p-3 mt-[28px] hover:border-[#0A192F] hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 ">
+                        <Link href="compete" className="text-[#CCD6F6] mt-3 flex items-center text-sm sm:text-base md:mt-[28px] border-[#48BAA7] font-semibold gap-2 border-gradient-to-r from-[#00CDBF] to-[#0A192F] rounded-[15px] p-3 mt-[28px] bg-gradient-to-r from-teal-500 to-teal-700 text-white hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 ">
                             View Events
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
@@ -104,20 +104,73 @@ export default function dashboard(){
                 </div>
             </div>
 
-            <div className="mt-12 sm:mt-20 ">
-                <span className="text-inter text-3xl font-bold text-foreground sm:text-4xl md:text-[40px]">Who are we <span className="text-[#48BAA7]">?</span></span>
-                <p className="mb-5"><span className="text-[#48BAA7] text-xl ">More Than a Chapter. A Community of Innovators.</span></p>
-                <p className="mb-2 text-sm font-semibold leading-relaxed text-foreground sm:text-base">The Computer Society of India – Pillai College of Engineering (CSI-PCE) is a premier student-driven technical chapter established in 2010, recognized as one of the largest student bodies in the Mumbai Chapter. Dedicated to fostering innovation, technical excellence, and collaborative learning, CSI-PCE empowers aspiring engineers through flagship hackathons, intense competitive coding circuits such as Code Arena and Coder of the Year (COY), hands-on development workshops, and its annual tech publication, ByteStream.</p>
-                <p className="text-sm font-semibold leading-relaxed text-foreground sm:text-base">Built exclusively for this vibrant community, the CSI Playground app serves as an interactive hub to level up your programming skills, compete with peers, and stay plugged into campus tech culture. Whether you are sharpening your Data Structures and Algorithms (DSA), practicing SQL queries, solving technical riddles, or gearing up for upcoming chapter competitions, the platform bridges classroom theory with real-world problem-solving—helping students code smarter, track their progress, and rise through the ranks.</p>
-                <Link href="https://csi.pce.ac.in" className="bg-gradient-to-r from-teal-500 to-teal-700 text-white hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 inline-flex gap-2 p-3 mt-5 ml-2 rounded-3xl font-bold items-center">Visit us <ArrowRight size={19}/></Link>
+            
 
-                <div className="mt-10 mb-20 sm:mb-30">
-                    <span className="text-inter text-[40px] font-bold text-foreground">Coder of the Year</span>
-                    <p className="mb-5"><span className="text-[#48BAA7] text-xl"> Think Fast. Code Smart. Rise Above.</span></p>
-                    <p className="text-foreground font-semibold">Coder of the Year (COY) is a flagship competitive coding initiative by CSI-PCE, organized in collaboration with the Coder's Club to encourage problem-solving, logical thinking and competitive programming among students across all engineering branches. Through multiple rounds of challenging coding competitions, participants test their programming abilities, compete with fellow developers and push their limits to earn the prestigious title of Coder of the Year.</p>
-                </div>
+{/* About CSI-PCE */}
+                <section className="mt-16 mb-16">
+                    <div className="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+                        <div>
+                            <h2 className="text-3xl font-bold text-foreground sm:text-4xl">
+                                About <span className="text-[#48BAA7]">CSI-PCE</span>
+                            </h2>
+                            <p className="mt-1 text-sm text-foreground/70 sm:text-base">
+                                More Than a Chapter. A Community of Innovators.
+                            </p>
+                        </div>
+
+                        <Link
+                            href="https://csi.pce.ac.in/"
+                            target="_blank"
+                            className="inline-flex w-fit items-center gap-2 text-sm font-semibold text-[#48BAA7] hover:gap-3 transition-all"
+                        >
+                            Official Website <ArrowRight size={17} />
+                        </Link>
+                    </div>
+
+                    <div className="rounded-2xl border border-[#48BAA7]/50 bg-card p-5 sm:p-7">
+                        <p className="text-sm font-medium leading-relaxed text-foreground sm:text-base">
+                            The Computer Society of India – Pillai College of Engineering
+                            (CSI-PCE) is a student-driven technical chapter established in
+                            2010. It focuses on fostering innovation, technical excellence
+                            and collaborative learning through workshops, hackathons,
+                            competitive coding and technical initiatives.
+                        </p>
+
+                        <div className="my-6 h-px bg-[#48BAA7]/30" />
+
+                        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+                            {[
+                                "Workshops & Seminars",
+                                "Study Circles",
+                                "Technical Events",
+                                "ByteStream"
+                            ].map((item) => (
+                                <div
+                                    key={item}
+                                    className="rounded-xl border border-[#48BAA7]/30 bg-background/80 p-3 text-center text-sm font-semibold text-foreground"
+                                >
+                                    {item}
+                                </div>
+                            ))}
+                        </div>
+
+                        <div className="mt-6 rounded-xl bg-background/80 p-4 sm:p-5">
+                            <h3 className="text-xl font-bold text-foreground">
+                                Coder of the Year <span className="text-[#48BAA7]">(COY)</span>
+                            </h3>
+
+                            <p className="mt-2 text-sm leading-relaxed text-foreground">
+                                Think Fast. Code Smart. Rise Above. COY is a flagship
+                                competitive coding initiative by CSI-PCE that encourages
+                                problem-solving, logical thinking and competitive programming
+                                through challenging coding rounds.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
                 
-            </div>
+        
         </main>
     )
 }

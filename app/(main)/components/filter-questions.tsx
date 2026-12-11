@@ -78,7 +78,7 @@ export function Filters({ onApply }: FiltersProps) {
   };
 
   return (
-    <section className="mt-[60px] rounded-xl border-2 border-[#48BAA7] bg-card p-10 text-foreground">
+    <section className="mt-[60px] rounded-xl border-[#48BAA7] bg-card p-10 text-foreground">
 
       <h2 className="flex items-center gap-3 font-bold">
         <svg

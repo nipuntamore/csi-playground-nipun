@@ -41,37 +41,50 @@ export function FullLeaderboard() {
       default:
         return {
           row: "border-l-4 border-l-transparent hover:bg-[#48BAA7]/10",
-          badge: "bg-background text-foreground border border-border",
+          badge: "border border-border bg-background text-foreground",
           icon: null,
         };
     }
   };
 
   return (
-    <div className="mx-auto mt-12 w-full max-w-4xl">
-      <div className="overflow-hidden rounded-2xl border border-border bg-card text-foreground shadow-lg">
+    <section className="mx-auto mt-8 w-full max-w-4xl min-w-0 sm:mt-12">
+      <div className="w-full overflow-hidden rounded-2xl border border-border bg-card text-foreground shadow-lg">
 
-        <div className="flex items-center justify-between border-b border-border bg-[#48BAA7]/10 px-6 py-5">
-          <div>
-            <h2 className="text-xl font-bold sm:text-2xl">
+        {/* Header */}
+        <div className="flex items-center justify-between gap-4 border-b border-border bg-[#48BAA7]/10 px-4 py-5 sm:px-6">
+          <div className="min-w-0">
+            <h2 className="text-lg font-bold sm:text-2xl">
               Overall Leaderboard
             </h2>
-            <p className="mt-1 text-sm text-foreground/60">
+            <p className="mt-1 text-xs text-foreground/60 sm:text-sm">
               Top performers of CSI Playground
             </p>
           </div>
 
-          <Trophy size={30} className="text-[#48BAA7]" />
+          <Trophy
+            size={28}
+            className="shrink-0 text-[#48BAA7] sm:h-8 sm:w-8"
+          />
         </div>
 
-        <div className="overflow-x-auto">
-          <table className="w-full min-w-[520px] border-collapse text-left">
+        {/* Leaderboard Table */}
+        <div className="w-full overflow-x-auto">
+          <table className="w-full min-w-[420px] border-collapse text-left">
             <thead>
-              <tr className="border-b border-border text-sm text-foreground/60">
-                <th className="px-6 py-4 font-semibold">Rank</th>
-                <th className="px-6 py-4 font-semibold">Name</th>
-                <th className="px-6 py-4 font-semibold">Branch</th>
-                <th className="px-6 py-4 font-semibold">Year</th>
+              <tr className="border-b border-border text-xs text-foreground/60 sm:text-sm">
+                <th className="w-[22%] px-4 py-4 font-semibold sm:px-6">
+                  Rank
+                </th>
+                <th className="w-[34%] px-4 py-4 font-semibold sm:px-6">
+                  Name
+                </th>
+                <th className="w-[22%] px-4 py-4 font-semibold sm:px-6">
+                  Branch
+                </th>
+                <th className="w-[22%] px-4 py-4 font-semibold sm:px-6">
+                  Year
+                </th>
               </tr>
             </thead>
 
@@ -84,10 +97,10 @@ export function FullLeaderboard() {
                     key={topper.id}
                     className={`border-b border-border/60 transition-colors last:border-b-0 ${style.row}`}
                   >
-                    <td className="px-6 py-4">
+                    <td className="px-4 py-3 sm:px-6 sm:py-4">
                       <div className="flex items-center gap-2">
                         <span
-                          className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold ${style.badge}`}
+                          className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold sm:text-sm ${style.badge}`}
                         >
                           {topper.rank}
                         </span>
@@ -95,15 +108,15 @@ export function FullLeaderboard() {
                       </div>
                     </td>
 
-                    <td className="px-6 py-4 font-semibold">
+                    <td className="px-4 py-3 text-sm font-semibold sm:px-6 sm:py-4 sm:text-base">
                       {topper.name}
                     </td>
 
-                    <td className="px-6 py-4 text-sm text-foreground/75">
+                    <td className="px-4 py-3 text-xs text-foreground/75 sm:px-6 sm:py-4 sm:text-sm">
                       {topper.branch}
                     </td>
 
-                    <td className="px-6 py-4 text-sm text-foreground/75">
+                    <td className="px-4 py-3 text-xs text-foreground/75 sm:px-6 sm:py-4 sm:text-sm">
                       {topper.year}
                     </td>
                   </tr>
@@ -113,11 +126,12 @@ export function FullLeaderboard() {
           </table>
         </div>
 
-        <div className="border-t border-border px-6 py-4 text-center text-xs text-foreground/50">
+        {/* Footer */}
+        <div className="border-t border-border px-4 py-4 text-center text-xs text-foreground/50 sm:px-6">
           Keep coding. Keep climbing.
         </div>
 
       </div>
-    </div>
+    </section>
   );
 }

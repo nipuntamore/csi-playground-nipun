@@ -25,7 +25,7 @@ export default function AllFooter() {
             Contact
           </Link>
         </div>
-      </div>      
+      </div>
     </footer>
   );
 }

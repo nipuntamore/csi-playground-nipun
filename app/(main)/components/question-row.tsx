@@ -1,23 +1,41 @@
-"use client"
-import Link from "next/link"
 
-export function QuestionRow(){
-    return(
-        <main>
-            <div className="border-b rounded-2xl flex items-center justify-between gap-12 px-3">
-                <div className="flex items-center gap-3">
-                    <h2 className="p-5">question data to be inserted here as i don't have data this is the sample written in this space</h2>
-                    <p className="bg-background text-foreground border rounded-2xl p-1 px-2 rounded-3xl">topic</p>
-                </div>
-                <div className="flex gap-3 items-center">
-                    <p className="border rounded-3xl p-1 px-2 border-[red] bg-[#ff0000]/20 ">difficulty</p>
-                    <Link href={"Question.tsx"} className="bg-[#48BAA7] rounded-3xl p-2 px-3">Solve</Link>
+"use client";
+
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+
+export function QuestionRow() {
+    return (
+        <div className="w-full rounded-xl border border-border bg-card px-4 py-4 text-foreground transition-all duration-200 hover:border-[#48BAA7]/60 sm:px-5">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+
+                {/* Question Details */}
+                <div className="flex min-w-0 flex-1 flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+                    <h2 className="min-w-0 text-sm font-semibold leading-relaxed text-foreground sm:text-base">
+                        Question data to be inserted here as I don't have data. This is the sample written in this space.
+                    </h2>
+
+                    <span className="w-fit shrink-0 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-foreground/70">
+                        Topic
+                    </span>
                 </div>
 
-                
+                {/* Difficulty and Solve */}
+                <div className="flex shrink-0 items-center justify-between gap-4 border-t border-border pt-3 sm:justify-end sm:border-0 sm:pt-0">
+                    <span className="rounded-full border border-red-500/40 bg-red-500/10 px-3 py-1 text-xs font-semibold text-red-500">
+                        Difficulty
+                    </span>
+
+                    <Link
+                        href="/Question"
+                        className="inline-flex items-center justify-center gap-2 rounded-full bg-[#48BAA7] px-5 py-2 text-sm font-semibold text-[#0A192F] transition-all duration-200 hover:bg-[#65D6C3] hover:shadow-md hover:shadow-[#48BAA7]/20"
+                    >
+                        Solve
+                        <ArrowUpRight size={16} />
+                    </Link>
+                </div>
+
             </div>
-            
-        </main>
-        
-    )
+        </div>
+    );
 }

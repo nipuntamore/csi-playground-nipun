@@ -10,7 +10,7 @@ const navLinks = [
   { name: 'Dashboard', href: '/dashboard' },
   { name: 'Prepare', href: '/prepare' },
   { name: 'compete', href:'/compete'},
-  { name: 'About', href: '/about' },
+  
 ];
 
 export default function Navbar() {

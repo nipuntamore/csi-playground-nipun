@@ -287,10 +287,10 @@ export default function AboutPage() {
                 </div>
             </div>
             <div className="flex w-full md:w-auto flex-col sm:flex-row flex-wrap items-center justify-center m-0 md:m-10 gap-3 sm:gap-5 md:gap-10">
-                <Link href="https://tally.so/r/D48kq5" className="flex text-[#CCD6F6] text-m  border-[#48BAA7] font-semibold gap-2 bg-gradient-to-r from-[#48BAA7] to-[#0A192F] rounded-[15px] p-3 hover:border-[#0A192F] hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 ">
+                <Link href="https://tally.so/r/D48kq5" className="flex text-[#0A192F] text-m  border-[#48BAA7] font-semibold gap-2 bg-[#48BAA7] rounded-[15px] p-3 hover:border-[#0A192F] hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 ">
                     Join us
                 </Link>
-                <Link href="https://csi.pce.ac.in/" className="flex text-m text-[#CCD6F6] border-[#48BAA7] font-semibold gap-2 bg-gradient-to-r from-[#48BAA7] to-[#0A192F] rounded-[15px] p-3 hover:border-[#0A192F] hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 ">
+                <Link href="https://csi.pce.ac.in/" className="flex text-m text-[#0A192F] border-[#48BAA7] font-semibold gap-2 bg-[#48BAA7] rounded-[15px] p-3 hover:border-[#0A192F] hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20 ">
                     Visit Official site
                 </Link>
             </div>

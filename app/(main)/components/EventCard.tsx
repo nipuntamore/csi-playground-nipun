@@ -1,3 +1,4 @@
+
 "use client"
 
 import Image from "next/image"
@@ -14,9 +15,9 @@ export interface EventData {
     time: string;
     registrationStatus: "open" | "closed";
     registrationLink: string;
-    small_desc:string;
-    poster2:string;
-    status:string
+    small_desc: string;
+    poster2: string;
+    status: string;
 }
 
 interface EventCardsProps {
@@ -27,9 +28,10 @@ export default function EventCard({ event }: EventCardsProps) {
     const isOpen = event.registrationStatus === "open";
 
     return (
-        <div className="flex flex-col md:flex-row items-stretch gap-6 rounded-xl bg-[#0A192F] p-4 border border-[#1C3555]">
-            {/* Poster Box (ab yahan close ho raha hai) */}
-            <div className="relative w-full md:w-[170px] aspect-[2/3] md:aspect-auto md:min-h-[235px] shrink-0 overflow-hidden rounded-lg border border-slate-500">
+        <div className="flex w-full flex-col items-stretch gap-5 rounded-xl border border-border bg-background p-4 text-foreground transition hover:border-[#48BAA7]/60 sm:p-5 md:flex-row md:gap-6">
+
+            {/* Poster */}
+            <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden rounded-lg border border-border sm:aspect-[2/1] md:aspect-auto md:min-h-[220px] md:w-[170px]">
                 <Image
                     src={event.poster}
                     alt={event.title}
@@ -39,15 +41,18 @@ export default function EventCard({ event }: EventCardsProps) {
                 />
             </div>
 
-            {/* Right Side Content (ab ye poster div ke BAHAR hai) */}
-            <div className="flex flex-1 min-w-0 flex-col justify-between gap-5 py-1 md:py-2 md:pr-2">
-                <div>
-                    <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
-                        <h2 className="text-2xl md:text-3xl font-semibold text-white">
+            {/* Event Details */}
+            <div className="flex min-w-0 flex-1 flex-col justify-between gap-5 py-1 md:py-2">
+
+                {/* Title, Status and Description */}
+                <div className="min-w-0">
+                    <div className="mb-3 flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-center">
+                        <h2 className="min-w-0 text-xl font-semibold text-foreground sm:text-2xl md:text-3xl">
                             {event.title}
                         </h2>
+
                         <span
-                            className={`rounded-full px-3 py-1 text-xs md:text-sm font-medium ${
+                            className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium sm:text-sm ${
                                 isOpen
                                     ? "bg-[#55DCC4] text-[#07172B]"
                                     : "bg-red-500/20 text-red-400"
@@ -57,28 +62,34 @@ export default function EventCard({ event }: EventCardsProps) {
                         </span>
                     </div>
 
-                    <p className="text-sm md:text-[15px] leading-7 text-[#CCD6F6]">
+                    <p className="text-sm leading-6 text-foreground/75 sm:text-[15px] sm:leading-7">
                         {event.description}
                     </p>
                 </div>
 
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
-                    <div className="flex flex-wrap items-center gap-6 text-sm text-white">
+                {/* Date, Time and Register Button */}
+                <div className="flex flex-col gap-4 border-t border-border pt-4 sm:flex-row sm:items-center sm:justify-between">
+
+                    <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-foreground/80">
                         <div className="flex items-center gap-2">
-                            <CalendarDays size={16} />
+                            <CalendarDays size={16} className="shrink-0 text-[#48BAA7]" />
                             <span>{event.date}</span>
                         </div>
+
                         <div className="flex items-center gap-2">
-                            <Clock3 size={16} />
+                            <Clock3 size={16} className="shrink-0 text-[#48BAA7]" />
                             <span>{event.time}</span>
                         </div>
                     </div>
 
                     <Link
-                        href={event.registrationLink}
+                        href={isOpen ? event.registrationLink : "#"}
                         aria-disabled={!isOpen}
                         tabIndex={isOpen ? 0 : -1}
-                        className={`inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 font-medium transition-all duration-300 shrink-0 ${
+                        onClick={(e) => {
+                            if (!isOpen) e.preventDefault();
+                        }}
+                        className={`inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-md px-5 py-2.5 text-sm font-medium transition-all duration-300 sm:w-auto ${
                             isOpen
                                 ? "bg-gradient-to-r from-teal-500 to-teal-700 text-white hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20"
                                 : "pointer-events-none bg-slate-700 text-slate-400"
