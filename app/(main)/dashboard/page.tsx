@@ -90,7 +90,7 @@ export default function dashboard(){
                     <circle cx="12" cy="18" r="0.8" fill="#46e5b8" stroke="none" />
                     <circle cx="16" cy="18" r="0.8" fill="#46e5b8" stroke="none" />
                 </svg>
-                <span className="text-xl sm:text-2xl">Upcoming Events</span></div>
+                <span className="text-xl sm:text-2xl">Featured Events</span></div>
                 
                 <div>
                     {events.map((event) =>
