@@ -38,25 +38,6 @@ export default function dashboard() {
                 <EventTabs />
             </section>
 
-            {/* Statistics + Leaderboard */}
-            <section className="mt-10 grid w-full min-w-0 grid-cols-1 items-start gap-8 lg:mt-20 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-6">
-
-                {/* Platform Statistics */}
-                <div className="w-full min-w-0">
-                    <h2 className="mb-5 border-l-[7px] border-[#48BAA7] pl-3 text-[26px] font-semibold sm:text-[32px] md:text-[36px]">
-                        Platform Statistics
-                    </h2>
-
-                    <StatsRow />
-                </div>
-
-                {/* Small Leaderboard */}
-                <div className="w-full min-w-0">
-                    <SmallLeaderboard />
-                </div>
-
-            </section>
-
         </main>
     );
 }

@@ -73,8 +73,6 @@ export default function dashboard(){
             
             <h2 className="mb-5 border-l-[7px] border-[#48BAA7] pl-3 text-2xl font-semibold sm:text-3xl md:text-[36px]">Platform Statistics</h2>
             <StatsRow/>
-            <h2 className="mt-10 mb-5 border-l-[7px] border-[#48BAA7] pl-3 text-2xl font-semibold  sm:mt-12 sm:text-3xl md:text-[36px]">Explore Practice</h2> 
-            <Diff_based_buttons/>
          
             <div className="mt-12 rounded-[15px] border border-[#172741] bg-card p-4 transition-shadow sm:mt-18 sm:p-6 duration-300 hover:shadow-[0_0_20px_rgba(61,165,70,0.6)]">
                 <div className="mb-5 flex items-center gap-3 font-semibold">
