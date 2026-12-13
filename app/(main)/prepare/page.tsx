@@ -36,7 +36,7 @@ export default function prepare() {
                             fill
                             priority
                             sizes="(max-width: 1024px) 100vw, 838px"
-                            className="object-cover object-center"
+                            className="object-cover object-center [.light_&]:invert-[0.92] [.light_&]:hue-rotate-180"
                         />
 
                         {/* Banner Content */}
@@ -47,7 +47,7 @@ export default function prepare() {
                         ">
                             <span className="
                                 font-inter font-bold
-                                text-[25px] text-[#CCD6F6]
+                                text-[25px] text-foreground
                                 sm:text-[36px] md:text-[45px]
                             ">
                                 Sharpen your
@@ -59,7 +59,7 @@ export default function prepare() {
                             <span className="
                                 mt-2 max-w-[500px]
                                 font-inter text-[12px]
-                                font-bold text-[#CCD6F6]
+                                font-bold text-foreground
                                 sm:text-[14px] md:text-[16px]
                             ">
                                 Explore a vast collection of coding problems

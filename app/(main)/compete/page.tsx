@@ -19,15 +19,15 @@ export default function dashboard() {
                     width={1196}
                     height={600}
                     priority
-                    className="h-full w-full object-cover object-center"
+                    className="h-full w-full object-cover object-center [.light_&]:invert-[0.92] [.light_&]:hue-rotate-180"
                 />
 
                 <div className="absolute inset-0 flex flex-col justify-center px-5 sm:px-10 md:px-[clamp(40px,12.06%,144px)]">
-                    <span className="font-inter text-[25px] font-bold text-[#CCD6F6] sm:text-[36px] md:text-[45px]">
+                    <span className="font-inter text-[25px] font-bold text-foreground sm:text-[36px] md:text-[45px]">
                         Compete<span className="text-[#48BAA7]">.</span> Prove<span className="text-[#48BAA7]">. Excel.</span>
                     </span>
 
-                    <span className="max-w-[600px] font-inter text-[11px] font-bold text-[#CCD6F6] sm:text-[14px] md:text-[16px]">
+                    <span className="max-w-[600px] font-inter text-[11px] font-bold text-foreground sm:text-[14px] md:text-[16px]">
                         Take part in coding contests, climb the leaderboard and showcase your skills at CSI PCE.
                     </span>
                 </div>

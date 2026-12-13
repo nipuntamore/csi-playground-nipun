@@ -11,7 +11,7 @@ export default function AboutPage() {
           width={1196}
           height={423}
           priority
-          className="w-full h-auto object-cover"
+          className="w-full h-auto object-cover [.light_&]:invert-[0.92] [.light_&]:hue-rotate-180"
         />
       </div>
 

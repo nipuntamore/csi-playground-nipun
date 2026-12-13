@@ -17,11 +17,11 @@ export default function dashboard(){
                     width={1195.75}
                     height={423.16}
                     priority
-                    className="h-[340px] w-full object-cover sm:h-[380px] md:h-auto"
+                    className="h-[340px] w-full object-cover sm:h-[380px] md:h-auto [.light_&]:invert-[0.92] [.light_&]:hue-rotate-180"
                 />
                 <div className="absolute inset-0 flex flex-col justify-center px-4 py-6 sm:px-8 md:mt-[69px] md:justify-start md:px-0 md:py-0 md:mx-[clamp(32px,12.06%,144px)]">
-                    <span className="font-inter text-3xl font-bold leading-tight text-[#CCD6F6] sm:text-5xl md:text-[64px]">Think<span className="text-[#48BAA7]">.</span> Code<span className="text-[#48BAA7]">. Compete.</span></span>
-                    <span className="mt-2 max-w-3xl font-inter text-sm font-bold leading-relaxed text-[#CCD6F6] sm:text-lg md:mt-0 md:text-[24px]">Practice programming, solve challenges, sharpen your skills and compete with fellow developers at PCE.</span>
+                    <span className="font-inter text-3xl font-bold leading-tight text-foreground sm:text-5xl md:text-[64px]">Think<span className="text-[#48BAA7]">.</span> Code<span className="text-[#48BAA7]">. Compete.</span></span>
+                    <span className="mt-2 max-w-3xl font-inter text-sm font-bold leading-relaxed text-foreground sm:text-lg md:mt-0 md:text-[24px]">Practice programming, solve challenges, sharpen your skills and compete with fellow developers at PCE.</span>
                     <div className="mt-3 flex flex-wrap gap-3 sm:gap-5 md:mt-0 md:gap-10">
                         <Link href="/prepare" className="text-[#CCD6F6] mt-3 flex items-center text-sm font-semibold gap-2 sm:text-base md:mt-[28px] border-[#48BAA7] rounded-[15px] p-3 bg-gradient-to-r from-teal-500 to-teal-700 text-white hover:scale-105 hover:shadow-lg hover:shadow-teal-500/20">
                             Explore problems 

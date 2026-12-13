@@ -51,7 +51,7 @@ export function ThemeToggle() {
                 group flex h-10 w-10 shrink-0
                 items-center justify-center
                 rounded-xl border border-border
-                bg-card text-foreground
+                text-foreground
                 transition-all duration-300 ease-in-out
                 hover:border-[#48BAA7]
                 hover:bg-[#48BAA7]/10
